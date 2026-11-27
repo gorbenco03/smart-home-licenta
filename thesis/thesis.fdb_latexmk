@@ -1,17 +1,17 @@
 # Fdb version 4
-["biber thesis"] 1781777152.20942 "thesis.bcf" "thesis.bbl" "thesis" 1781912897.11829 0
+["biber thesis"] 1782389545.14429 "thesis.bcf" "thesis.bbl" "thesis" 1782389655.40567 0
   "./cls/bib.bib" 1781773972.65537 12535 9623b52b8723435eed9a78370a93f91b ""
-  "thesis.bcf" 1781912896.56535 117882 955f0064e8728cfe62bd1dce382709e8 "xelatex"
+  "thesis.bcf" 1782389654.94037 117882 955f0064e8728cfe62bd1dce382709e8 "xelatex"
   (generated)
   "thesis.bbl"
   "thesis.blg"
   (rewritten before read)
-["xdvipdfmx"] 1781912896.69141 "thesis.xdv" "thesis.pdf" "thesis" 1781912897.12046 0
-  "thesis.xdv" 1781912896.56665 1604852 e031d2ea52b5dc52d1c760e131c6c791 "xelatex"
+["xdvipdfmx"] 1782389655.04033 "thesis.xdv" "thesis.pdf" "thesis" 1782389655.40725 0
+  "thesis.xdv" 1782389654.94157 1604900 cadbe1d7165ef980916e4c371e9d8e05 "xelatex"
   (generated)
   "thesis.pdf"
   (rewritten before read)
-["xelatex"] 1781912892.65207 "thesis.tex" "thesis.xdv" "thesis" 1781912897.11837 0
+["xelatex"] 1782389651.55802 "thesis.tex" "thesis.xdv" "thesis" 1782389655.40573 0
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136768653 1528 f853c4d1b4e0550255e02831fdc8496f ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -185,7 +185,7 @@
   "/usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf" 1739380943 42148 61becc7c670cd061bb319c643c27fdd4 ""
   "/usr/local/texlive/2025/texmf-var/web2c/xetex/xelatex.fmt" 1741450550 5639796 b6822fbf027c6598cec2e241e0925725 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "chapters/cap1_introducere.tex" 1781910115.69448 15080 1b218e345fc17612366460d8f82c4a09 ""
+  "chapters/cap1_introducere.tex" 1782389638.7373 15116 e52e362ab3d8abe7cba3ce01cb712df3 ""
   "chapters/cap2_studii.tex" 1781910115.72973 18027 1ea6af5e6ef0df1d26f371ae0659bc9d ""
   "chapters/cap3_metodologie.tex" 1781910115.76248 34096 e943760c89addde34eafcd74843a512f ""
   "chapters/cap4_implementare.tex" 1781912881.06352 36056 eeb8fa64fab928755381e33f1038b806 ""
@@ -212,14 +212,14 @@
   "pics/fig-usecase.pdf" 1781776242.36913 379203 3973efbd9a9a2ff400dce87313190c42 ""
   "pics/logo/ac.png" 1781773880.66158 7464 1be4cd66e0960b77eb79a54795d96d10 ""
   "pics/logo/upt.png" 1781773880.6589 3783 5d8a2832b03e338edcf23dfd3566536d ""
-  "thesis.aux" 1781912896.53935 71517 fb9f3dbb6ce21abe0f47de9c4aac46d2 "xelatex"
-  "thesis.bbl" 1781777153.85251 58880 02ff2dd9f68941ef8b1a7c0cf8f8662e "biber thesis"
-  "thesis.lof" 1781912896.56654 4155 d4cf9817450fed84f57f71e2f2f6b835 "xelatex"
-  "thesis.lot" 1781912896.5666 1535 1fade3d5ffee67e91a58eb25b8fba14e "xelatex"
-  "thesis.out" 1781912894.49437 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
-  "thesis.run.xml" 1781912896.56639 2360 86e3b533bf0e8680a557cb3d656edba8 "xelatex"
+  "thesis.aux" 1782389654.91686 71517 fb9f3dbb6ce21abe0f47de9c4aac46d2 "xelatex"
+  "thesis.bbl" 1782389547.46097 58880 02ff2dd9f68941ef8b1a7c0cf8f8662e "biber thesis"
+  "thesis.lof" 1782389654.94143 4155 d4cf9817450fed84f57f71e2f2f6b835 "xelatex"
+  "thesis.lot" 1782389654.94153 1535 1fade3d5ffee67e91a58eb25b8fba14e "xelatex"
+  "thesis.out" 1782389653.17991 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
+  "thesis.run.xml" 1782389654.94122 2360 86e3b533bf0e8680a557cb3d656edba8 "xelatex"
   "thesis.tex" 1781873971.89664 8432 64ba62c165de701b80edfb6424c507c3 ""
-  "thesis.toc" 1781912896.56646 10870 46dfa98e9be3b16f94e6595ec4d747d4 "xelatex"
+  "thesis.toc" 1782389654.94134 10870 46dfa98e9be3b16f94e6595ec4d747d4 "xelatex"
   (generated)
   "thesis.aux"
   "thesis.bcf"
